@@ -448,7 +448,7 @@ footer p{margin:0;max-width:none}
         </a>
         <div class="pub-head">
           <h3><a href="https://junyi2005.github.io/pewam/">Keep the Effect, Drop the Actor: Programmable Effect-to-Execution World-Action Models</a></h3>
-          <p class="authors"><span class="me">Junyi Hu</span>, Zhewen He, Yi Fang</p>
+          <p class="authors"><span class="me">Junyi Hu</span>, Zhewen He, Zhenhua Li, Yi Fang</p>
           <div class="meta">
             <span class="tag preprint">Under Review</span>
             <span class="tag role">First Author</span>
@@ -467,7 +467,8 @@ footer p{margin:0;max-width:none}
       </p>
       <div class="links-row">
         <a href="https://junyi2005.github.io/pewam/">Project page</a><span class="sep">·</span>
-        <a href="https://junyi2005.github.io/pewam/pewam.pdf">PDF</a><span class="sep">·</span>
+        <a href="https://arxiv.org/abs/2610.02398">arXiv</a><span class="sep">·</span>
+        <a href="https://arxiv.org/pdf/2610.02398">PDF</a><span class="sep">·</span>
         <a href="https://junyi2005.github.io/pewam/#video">Video</a>
       </div>
     </article>
@@ -484,7 +485,7 @@ footer p{margin:0;max-width:none}
         </a>
         <div class="pub-head">
           <h3><a href="https://junyi2005.github.io/s-jepa/">Planning as Likelihood Evaluation: A Score-Based Theory of Joint-Embedding World Models</a></h3>
-          <p class="authors"><span class="me">Junyi Hu</span><sup>*</sup>, Zhewen He<sup>*</sup>, Jiazhao Liang, Haomian Huang, Shuaihang Yuan, Yi Fang</p>
+          <p class="authors"><span class="me">Junyi Hu</span><sup>*</sup>, Zhewen He<sup>*</sup>, Shuaihang Yuan, Haomian Huang, Jiazhao Liang, Zhenhua Li, Yi Fang</p>
           <div class="meta">
             <span class="tag preprint">Under Review</span>
             <span class="tag role">Co-First Author</span>
@@ -505,7 +506,8 @@ footer p{margin:0;max-width:none}
       </p>
       <div class="links-row">
         <a href="https://junyi2005.github.io/s-jepa/">Project page</a><span class="sep">·</span>
-        <a href="https://junyi2005.github.io/s-jepa/s-jepa.pdf">PDF</a>
+        <a href="https://arxiv.org/abs/2611.39990">arXiv</a><span class="sep">·</span>
+        <a href="https://arxiv.org/pdf/2611.39990">PDF</a>
       </div>
     </article>
 
@@ -519,7 +521,7 @@ footer p{margin:0;max-width:none}
         </a>
         <div class="pub-head">
           <h3><a href="https://junyi2005.github.io/rs-jepa/">Recursive Self-Models for Efficient and Long-Horizon JEPA Planning</a></h3>
-          <p class="authors">Zhewen He<sup>*</sup>, <span class="me">Junyi Hu</span><sup>*</sup>, Jiazhao Liang, Haomian Huang, Shuaihang Yuan, Yi Fang</p>
+          <p class="authors">Zhewen He<sup>*</sup>, <span class="me">Junyi Hu</span><sup>*</sup>, Jiazhao Liang, Haomian Huang, Zhenhua Li, Shuaihang Yuan, Yi Fang</p>
           <div class="meta">
             <span class="tag preprint">Under Review</span>
             <span class="tag role">Co-First Author</span>
@@ -538,7 +540,8 @@ footer p{margin:0;max-width:none}
       </p>
       <div class="links-row">
         <a href="https://junyi2005.github.io/rs-jepa/">Project page</a><span class="sep">·</span>
-        <a href="https://junyi2005.github.io/rs-jepa/rs-jepa.pdf">PDF</a>
+        <a href="https://arxiv.org/abs/2611.39342">arXiv</a><span class="sep">·</span>
+        <a href="https://arxiv.org/pdf/2611.39342">PDF</a>
       </div>
     </article>
 
@@ -574,16 +577,16 @@ footer p{margin:0;max-width:none}
       </div>
     </article>
 
-    <!-- ── HeatDiT ───────────────────────────────────────────── -->
-    <article class="pub" id="heatdit">
+    <!-- ── HeatGen ───────────────────────────────────────────── -->
+    <article class="pub" id="heatgen">
       <div class="pub-top">
-        <a class="teaser" href="https://junyi2005.github.io/heatdit/">
+        <a class="teaser" href="https://junyi2005.github.io/heatgen/">
           <img loading="lazy"
-               src="heatdit/static/teaser.jpg"
-               alt="Meshes textured by HeatDiT from a single input image, shown near the input view, from the side and from the unseen back.">
+               src="heatgen/static/teaser.jpg"
+               alt="Meshes textured by HeatGen from a single input image, shown near the input view, from the side and from the unseen back.">
         </a>
         <div class="pub-head">
-          <h3><a href="https://junyi2005.github.io/heatdit/">HeatDiT: Intrinsic Texture Diffusion with Heat-Closed Chart Tokens</a></h3>
+          <h3><a href="https://junyi2005.github.io/heatgen/">HeatGen: Intrinsic Texture Diffusion with Heat-Closed Chart Tokens</a></h3>
           <p class="authors">Zhewen He<sup>*</sup>, <span class="me">Junyi Hu</span><sup>*</sup>, Yi Fang</p>
           <div class="meta">
             <span class="tag preprint">Under Review</span>
@@ -594,14 +597,15 @@ footer p{margin:0;max-width:none}
       </div>
       <p class="blurb">
         Meshes from image-to-3D generators and scanners rarely come with a usable UV atlas, and they are full
-        of thin shells and touching parts. HeatDiT runs texture diffusion on the surface itself. Its state is a
+        of thin shells and touching parts. HeatGen runs texture diffusion on the surface itself. Its state is a
         set of chart tokens on overlapping local charts, chosen so that blurring a texture by heat flow along
         the surface has a closed form, which gives a coarse-to-fine diffusion process with no global
         eigenbasis. Experiments are on image-to-mesh texturing.
       </p>
       <div class="links-row">
-        <a href="https://junyi2005.github.io/heatdit/">Project page</a><span class="sep">·</span>
-        <a href="https://junyi2005.github.io/heatdit/heatdit.pdf">PDF</a>
+        <a href="https://junyi2005.github.io/heatgen/">Project page</a><span class="sep">·</span>
+        <a href="https://arxiv.org/abs/2611.39999">arXiv</a><span class="sep">·</span>
+        <a href="https://arxiv.org/pdf/2611.39999">PDF</a>
       </div>
     </article>
     <p class="eqnote"><sup>*</sup> Equal contribution.</p>
@@ -636,7 +640,7 @@ footer p{margin:0;max-width:none}
         using nothing but local geometry, which makes it a natural way to write down how local influence builds
         up into global structure. Denoising diffusion has the same structure: its noise level, like time in
         heat flow, sets the scale at which a signal is seen, from coarse layout down to detail, and I read both
-        <a href="#sjepa">S-JEPA</a> and <a href="#heatdit">HeatDiT</a> through that scale.
+        <a href="#sjepa">S-JEPA</a> and <a href="#heatgen">HeatGen</a> through that scale.
       </p>
     </div>
   </div>

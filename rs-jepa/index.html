@@ -173,18 +173,22 @@
 
 <header>
   <div class="wrap">
-    <p class="venue">Under review</p>
+    <p class="venue">arXiv 2611.39342</p>
     <h1><span class="name">Recursive Self-Models</span></h1>
     <p class="subtitle">for Efficient and Long-Horizon JEPA Planning</p>
 
-    <p class="authors">Zhewen He<sup>*</sup> &nbsp;·&nbsp; Junyi Hu<sup>*</sup> &nbsp;·&nbsp; Jiazhao Liang &nbsp;·&nbsp; Haomian Huang &nbsp;·&nbsp; Shuaihang Yuan &nbsp;·&nbsp; Yi Fang</p>
-    <p class="affil">New York University Abu Dhabi</p>
+    <p class="authors">Zhewen He<sup>*</sup> &nbsp;·&nbsp; Junyi Hu<sup>*</sup> &nbsp;·&nbsp; Jiazhao Liang &nbsp;·&nbsp; Haomian Huang &nbsp;·&nbsp; Zhenhua Li &nbsp;·&nbsp; Shuaihang Yuan &nbsp;·&nbsp; Yi Fang</p>
+    <p class="affil">New York University</p>
     <p class="corr"><sup>*</sup> equal contribution</p>
 
     <nav class="links">
-      <a class="btn" href="rs-jepa.pdf">
+      <a class="btn" href="https://arxiv.org/pdf/2611.39342">
         <svg viewBox="0 0 16 16"><path d="M4 1h5l3 3v11H4V1zm5 1v3h3"/></svg>
         Paper (PDF)
+      </a>
+      <a class="btn ghost" href="https://arxiv.org/abs/2611.39342">
+        <svg viewBox="0 0 16 16"><path d="M2 2h3l3 4.2L11 2h3l-4.5 6L14 14h-3l-3-4.2L5 14H2l4.5-6L2 2z"/></svg>
+        arXiv
       </a>
       <a class="btn ghost" href="#citation">
         <svg viewBox="0 0 16 16"><path d="M2 3h12v2H2V3zm0 4h12v2H2V7zm0 4h8v2H2v-2z"/></svg>
@@ -210,22 +214,22 @@
 <section id="abstract">
   <h2>Abstract</h2>
   <p class="lead">Latent world models plan by searching for actions whose imagined outcome approaches a
-    goal, but this signal is reliable only a few steps ahead. Hierarchical planners extend the reach by
+    goal, but this signal is reliable only a few steps ahead. Hierarchical planners extend reach by
     proposing subgoals with a coarser world model, yet the lower-level planner often cannot reach those
     subgoals. We argue that the upper level should model where <em>its own lower-level planner</em> lands
     when pursuing a subgoal, rather than how the world evolves under abstract actions. We call this a
     <em class="term">self-model</em>, and the resulting recursive planner <b>RS-JEPA</b>.</p>
   <p>Since reach can only be measured by execution, the self-improvement loop trains the self-model only on
-    executed pursuits and their hindsight relabels, and the hierarchy improves with use. In an idealized
-    setting with deterministic dynamics, a perfect world model and exact search, we prove that an optimistic
+    executed pursuits and their hindsight relabels, and the hierarchy improves with use. Under
+    deterministic dynamics, a perfect world model and exact search, we prove that an optimistic
     self-model collapses a hierarchy of any depth to its flat planner and that a calibrated hierarchy of depth
     <i>K</i> has the reach of a flat planner whose horizon is exponential in <i>K</i> at compute linear in
     <i>K</i>. Training on executed outcomes provably reaches a unique fixed point within <i>K</i> rounds, while
     training on imagined outcomes leaves an optimistic self-model in place. Because each level searches a short
     subproblem the level below can solve, and a prior learned from past plans warm-starts that search, the
     planner needs far fewer model evaluations per decision than flat search.</p>
-  <p>The method applies to any JEPA world model, and we instantiate it on V-JEPA 2-AC and LeWM. Under the
-    language-conditioned protocol for LIBERO and RoboCasa, with about 10,000 self-improvement episodes budgeted
+  <p>It applies to any JEPA world model; we instantiate it on V-JEPA 2-AC and LeWM. Under the
+    language-conditioned protocol for LIBERO and RoboCasa, with about 10,000 self-improvement episodes
     per suite, RS-JEPA reaches 50.7% success on LIBERO-Long, with about 44× fewer model evaluations per
     decision than V-JEPA 2-AC at equal success and 18× fewer at their operating points. Within the same
     system, a world-model upper level in place of the self-model loses most of the gain. On a real robot,
@@ -266,16 +270,16 @@
 
 <section id="citation">
   <h2>Citation</h2>
-<pre>@misc{he2026rsjepa,
-  title  = {Recursive Self-Models for Efficient and Long-Horizon JEPA Planning},
-  author = {He, Zhewen and Hu, Junyi and Liang, Jiazhao and Huang, Haomian and Yuan, Shuaihang and Fang, Yi},
-  year   = {2026},
-  note   = {Preprint}
+<pre>@article{he2026rsjepa,
+  title   = {Recursive Self-Models for Efficient and Long-Horizon JEPA Planning},
+  author  = {He, Zhewen and Hu, Junyi and Liang, Jiazhao and Huang, Haomian and Li, Zhenhua and Yuan, Shuaihang and Fang, Yi},
+  journal = {arXiv preprint arXiv:2611.39342},
+  year    = {2026}
 }</pre>
 </section>
 
 <footer>
-  <p>New York University Abu Dhabi &nbsp;·&nbsp;
+  <p>New York University &nbsp;·&nbsp;
      <a href="mailto:jh10472@nyu.edu">jh10472@nyu.edu</a></p>
 </footer>
 
